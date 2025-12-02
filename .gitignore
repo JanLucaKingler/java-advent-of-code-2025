@@ -1,9 +1,13 @@
 ### IntelliJ IDEA ###
+*.iml
+.idea/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
 
+### Folder
+input/
 ### Eclipse ###
 .apt_generated
 .classpath
